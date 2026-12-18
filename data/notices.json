@@ -55,6 +55,15 @@
   },
   {
     "id": 7,
+    "date": "2026-11-9",
+    "category": "기고",
+    "title": "[테크 문화 비평] 인공지능(AI), 과실은 위로, 비용은 아래로",
+    "author": "사무국",
+    "pinned": false,
+    "body": "공공뉴스 기고 </br><a href='https://www.00news.co.kr/news/articleView.html?idxno=107849' target='_blank' rel='noopener'>[테크 문화 비평] 인공지능(AI), 과실은 위로, 비용은 아래로</a>"
+  },
+  {
+    "id": 8,
     "date": "2026-11-18",
     "category": "기고",
     "title": "[테크 문화 비평] 편리함의 대가, 그리고 느린 질문",
@@ -63,7 +72,7 @@
     "body": "공공뉴스 기고 </br><a href='https://www.00news.co.kr/news/articleView.html?idxno=108183' target='_blank' rel='noopener'>[테크 문화 비평] 편리함의 대가, 그리고 느린 질문</a>"
   },
   {
-    "id": 8,
+    "id": 9,
     "date": "2026-12-18",
     "category": "기고",
     "title": "[박혜준의 컬쳐레조넌스] AI와 인간배우, 그 공존과 실존",
